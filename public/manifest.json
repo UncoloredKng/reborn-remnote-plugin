@@ -4,10 +4,20 @@
   "name": "Reborn — Mots du jour",
   "author": "Fabio",
   "repoUrl": "https://github.com/UncoloredKng/reborn-remnote-plugin",
-  "version": { "major": 0, "minor": 1, "patch": 0 },
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
   "theme": [],
   "enableOnMobile": false,
   "description": "Ajoute chaque jour les nouveaux mots de coréen choisis par Reborn et suit l'objectif de 50 révisions.",
   "requestNative": false,
-  "requiredScopes": [{ "type": "All", "level": "ReadCreateModify" }]
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "ReadCreateModify"
+    }
+  ],
+  "unlisted": true
 }
