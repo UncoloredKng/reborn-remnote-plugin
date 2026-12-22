@@ -134,6 +134,51 @@
           "차가 {{막히는 바람에}} 비행기를 놓쳤다."
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "words": [
+        {
+          "ko": "고령화",
+          "fr": "vieillissement de la population",
+          "example": "고령화가 빠르게 진행되면서 일할 사람이 줄고 있다.",
+          "level": 5
+        },
+        {
+          "ko": "저출산",
+          "fr": "faible natalité",
+          "example": "저출산이 계속되면 인구가 줄어들 수밖에 없다.",
+          "level": 5
+        },
+        {
+          "ko": "복지",
+          "fr": "protection sociale, bien-être social",
+          "example": "정부는 노인 복지를 위한 예산을 늘렸다.",
+          "level": 4
+        },
+        {
+          "ko": "세대",
+          "fr": "génération",
+          "example": "세대 간의 생각 차이를 줄이려면 대화가 필요하다.",
+          "level": 4
+        },
+        {
+          "ko": "부양하다",
+          "fr": "subvenir aux besoins de (sa famille)",
+          "example": "그는 혼자 일하며 가족을 부양하고 있다.",
+          "level": 5
+        }
+      ],
+      "grammar": {
+        "form": "A/V-(으)ㄹ수록",
+        "meaning": "plus… plus…",
+        "rule": "Sans 받침 : -ㄹ수록 · avec 받침 : -을수록 · radical en ㄹ : 멀수록 · N : -일수록 · pour insister : -(으)면 -(으)ㄹ수록",
+        "clozes": [
+          "산에서는 높이 {{올라갈수록}} 기온이 낮아진다.",
+          "나이가 {{많을수록}} 건강에 신경을 써야 한다.",
+          "생각하면 {{생각할수록}} 화가 난다."
+        ]
+      }
     }
   ]
 }
