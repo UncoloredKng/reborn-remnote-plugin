@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+*.zip
+# Sauvegardes locales
+_backup-*/

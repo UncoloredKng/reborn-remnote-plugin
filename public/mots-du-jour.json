@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-20",
+  "words": [
+    { "ko": "비율", "fr": "proportion, taux", "example": "운동을 하는 사람의 비율이 높아졌다.", "level": 4 },
+    { "ko": "응답자", "fr": "personne interrogée (sondage)", "example": "응답자의 30%가 '그렇다'고 답했다.", "level": 4 },
+    { "ko": "원인", "fr": "cause, origine", "example": "사고의 원인을 조사하고 있다.", "level": 3 },
+    { "ko": "발전", "fr": "développement, progrès", "example": "기술이 빠르게 발전하고 있다.", "level": 3 },
+    { "ko": "정책", "fr": "politique (publique), mesure", "example": "정부는 새로운 정책을 발표했다.", "level": 4 }
+  ]
+}
