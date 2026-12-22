@@ -1,0 +1,139 @@
+{
+  "days": [
+    {
+      "date": "2026-12-19",
+      "words": [
+        {
+          "ko": "꾸준히",
+          "fr": "régulièrement, avec constance",
+          "example": "매일 꾸준히 공부하면 실력이 늘어요.",
+          "level": 3
+        },
+        {
+          "ko": "실천하다",
+          "fr": "mettre en pratique",
+          "example": "계획을 세우는 것보다 실천하는 것이 더 어렵다.",
+          "level": 4
+        },
+        {
+          "ko": "뒤처지다",
+          "fr": "prendre du retard, être à la traîne",
+          "example": "며칠 쉬었더니 진도에 뒤처졌다.",
+          "level": 4
+        },
+        {
+          "ko": "성취감",
+          "fr": "sentiment d'accomplissement",
+          "example": "목표를 이루면 큰 성취감을 느낀다.",
+          "level": 4
+        },
+        {
+          "ko": "의욕",
+          "fr": "motivation, envie (de faire)",
+          "example": "아침에는 공부할 의욕이 생기지 않는다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "A/V-(으)ㄴ/는 데다가",
+        "meaning": "en plus de… (2e info dans le même sens)",
+        "rule": "V présent : -는 데다가 · V passé et A : -(으)ㄴ 데다가 · N : -인 데다가 · 있다/없다 : -는 데다가",
+        "clozes": [
+          "이 집은 넓은 {{데다가}} 깨끗해요.",
+          "길이 {{막히는 데다가}} 비까지 와서 늦었어요.",
+          "그는 {{의사인 데다가}} 요리도 잘한다."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "words": [
+        {
+          "ko": "비율",
+          "fr": "proportion, taux",
+          "example": "운동을 하는 사람의 비율이 높아졌다.",
+          "level": 4
+        },
+        {
+          "ko": "응답자",
+          "fr": "personne interrogée (sondage)",
+          "example": "응답자의 30%가 '그렇다'고 답했다.",
+          "level": 4
+        },
+        {
+          "ko": "원인",
+          "fr": "cause, origine",
+          "example": "사고의 원인을 조사하고 있다.",
+          "level": 3
+        },
+        {
+          "ko": "발전",
+          "fr": "développement, progrès",
+          "example": "기술이 빠르게 발전하고 있다.",
+          "level": 3
+        },
+        {
+          "ko": "정책",
+          "fr": "politique (publique), mesure",
+          "example": "정부는 새로운 정책을 발표했다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "Style écrit -ㄴ/는다",
+        "meaning": "style écrit neutre (obligatoire aux questions 52 à 54)",
+        "rule": "V + 받침 : -는다 (먹는다) · V sans 받침 : -ㄴ다 (간다) · A : forme du dictionnaire (높다) · passé : -았/었다",
+        "clozes": [
+          "운동을 하는 직장인이 18%에서 31%로 {{증가하였다}}.",
+          "요즘 많은 사람들이 아침에 운동을 {{한다}}.",
+          "이러한 변화의 원인은 건강에 대한 관심이 {{높아졌기}} 때문이다."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "words": [
+        {
+          "ko": "오염",
+          "fr": "pollution",
+          "example": "공장 폐수 때문에 강물의 오염이 심해졌다.",
+          "level": 4
+        },
+        {
+          "ko": "배출",
+          "fr": "émission, rejet",
+          "example": "이산화탄소 배출을 줄이기 위한 정책이 필요하다.",
+          "level": 4
+        },
+        {
+          "ko": "기후",
+          "fr": "climat",
+          "example": "기후 변화로 여름이 점점 더워지고 있다.",
+          "level": 4
+        },
+        {
+          "ko": "일회용품",
+          "fr": "produits jetables",
+          "example": "매장 안에서는 일회용품 사용이 금지되었다.",
+          "level": 4
+        },
+        {
+          "ko": "친환경",
+          "fr": "écologique, respectueux de l'environnement",
+          "example": "정부는 친환경 자동차 구매를 지원하고 있다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "V-는 바람에",
+        "meaning": "à cause de (un imprévu, résultat gênant)",
+        "rule": "Verbe seulement, toujours -는 바람에 même au passé · 2e partie au passé · pas d'ordre ni de proposition après",
+        "clozes": [
+          "늦잠을 {{자는 바람에}} 회의에 늦었다.",
+          "갑자기 비가 {{오는 바람에}} 소풍이 취소되었다.",
+          "차가 {{막히는 바람에}} 비행기를 놓쳤다."
+        ]
+      }
+    }
+  ]
+}

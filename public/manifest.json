@@ -10,7 +10,7 @@
     "patch": 0
   },
   "theme": [],
-  "enableOnMobile": false,
+  "enableOnMobile": true,
   "description": "Ajoute chaque jour les nouveaux mots de coréen choisis par Reborn et suit l'objectif de 50 révisions.",
   "requestNative": false,
   "requiredScopes": [

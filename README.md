@@ -22,7 +22,7 @@ Chaque jour, le plugin ajoute dans RemNote les nouveaux mots de coréen et la fo
 ### Réglages
 | Réglage | Par défaut | Rôle |
 |---|---|---|
-| Adresse des mots du jour (JSON) | `mots-du-jour.json` (fichier fourni avec le plugin) | Adresse du fichier lu |
+| Adresse des mots du jour (JSON) | `words/mots-du-jour.json` de ce dépôt (raw.githubusercontent.com), mis à jour chaque matin | Adresse du fichier lu |
 | Document qui contient « Mots du jour » | `Korean` | Document parent du document « Mots du jour » |
 | Documents comptés | `Korean` | Documents dont les cartes dues sont comptées dans le bilan (séparés par des virgules) |
 | Heure de début de la journée de révision | `4` | Heure à laquelle la journée de révision change, comme dans RemNote |
@@ -85,7 +85,7 @@ Every day, the plugin adds the day's new Korean words and grammar pattern to Rem
 ### Settings
 | Setting | Default | Purpose |
 |---|---|---|
-| Adresse des mots du jour (JSON) | `mots-du-jour.json` (file bundled with the plugin) | Address of the file to read |
+| Adresse des mots du jour (JSON) | `words/mots-du-jour.json` in this repo (raw.githubusercontent.com), updated every morning | Address of the file to read |
 | Document qui contient « Mots du jour » | `Korean` | Parent document of the "Mots du jour" document |
 | Documents comptés | `Korean` | Documents whose due cards are counted in the summary (comma-separated) |
 | Heure de début de la journée de révision | `4` | Hour at which the review day changes, as in RemNote |

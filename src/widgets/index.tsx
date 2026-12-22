@@ -38,7 +38,7 @@ type WordsFile = { days: Daily[] } | Daily;
 const GRAMMAR_HEADING = 'Grammaire';
 const GRAMMAR_KEY = 'reborn-added-grammar'; // formes de grammaire déjà ajoutées (synchronisé)
 
-const DEFAULT_WORDS_URL = 'mots-du-jour.json'; // servi par le plugin lui-même en mode dev
+const DEFAULT_WORDS_URL = 'https://raw.githubusercontent.com/UncoloredKng/reborn-remnote-plugin/main/words/mots-du-jour.json'; // liste mise à jour chaque matin par Reborn (en dev : mettre mots-du-jour.json)
 const DEFAULT_PARENT = 'Korean'; // document qui contient « Mots du jour »
 const MOVED_KEY = 'reborn-doc-moved';
 const DEFAULT_SCOPE = 'Korean'; // documents comptés pour les cartes dues (Korean contient Korean Random List, Level…, Kr-…)
