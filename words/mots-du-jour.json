@@ -179,6 +179,51 @@
           "생각하면 {{생각할수록}} 화가 난다."
         ]
       }
+    },
+    {
+      "date": "2026-12-23",
+      "words": [
+        {
+          "ko": "채용",
+          "fr": "recrutement, embauche",
+          "example": "기업들이 신입 사원 채용을 늘리고 있다.",
+          "level": 4
+        },
+        {
+          "ko": "임금",
+          "fr": "salaire, rémunération",
+          "example": "물가는 크게 올랐지만 임금은 그대로이다.",
+          "level": 4
+        },
+        {
+          "ko": "업무",
+          "fr": "tâche, travail (professionnel)",
+          "example": "그는 새로운 업무에 빨리 적응했다.",
+          "level": 4
+        },
+        {
+          "ko": "경력",
+          "fr": "expérience professionnelle, parcours",
+          "example": "이 일을 하려면 3년 이상의 경력이 필요하다.",
+          "level": 4
+        },
+        {
+          "ko": "실업",
+          "fr": "chômage",
+          "example": "경기가 나빠지면서 실업 문제가 심각해졌다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "A/V-(으)ㄹ 리가 없다",
+        "meaning": "il est impossible que…",
+        "rule": "Sans 받침 : -ㄹ 리가 없다 · avec 받침 : -을 리가 없다 · radical en ㄹ : 알 리가 없다 · passé : -았/었을 리가 없다 · N : -일 리가 없다",
+        "clozes": [
+          "그렇게 정직한 사람이 거짓말을 {{할 리가 없다}}.",
+          "이 식당은 늘 손님이 많으니까 맛이 {{없을 리가 없다}}.",
+          "어제 하루 종일 같이 있었으니까 그가 그 일을 {{했을 리가 없다}}."
+        ]
+      }
     }
   ]
 }
