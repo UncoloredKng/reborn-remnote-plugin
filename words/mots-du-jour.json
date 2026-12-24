@@ -224,6 +224,51 @@
           "어제 하루 종일 같이 있었으니까 그가 그 일을 {{했을 리가 없다}}."
         ]
       }
+    },
+    {
+      "date": "2026-12-24",
+      "words": [
+        {
+          "ko": "질병",
+          "fr": "maladie (terme formel)",
+          "example": "흡연은 여러 가지 질병의 원인이 된다.",
+          "level": 4
+        },
+        {
+          "ko": "예방",
+          "fr": "prévention",
+          "example": "독감 예방을 위해 손을 자주 씻어야 한다.",
+          "level": 4
+        },
+        {
+          "ko": "수면",
+          "fr": "sommeil (terme formel)",
+          "example": "수면이 부족하면 집중력이 떨어진다.",
+          "level": 4
+        },
+        {
+          "ko": "비만",
+          "fr": "obésité",
+          "example": "운동량이 적을수록 비만이 되기 쉽다.",
+          "level": 4
+        },
+        {
+          "ko": "회복",
+          "fr": "rétablissement, récupération",
+          "example": "수술 후 회복이 빨라서 일주일 만에 퇴원했다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "V-(으)ㄹ 뻔하다",
+        "meaning": "faillir faire… (mais ce n'est pas arrivé)",
+        "rule": "Sans 받침 : -ㄹ 뻔했다 · avec 받침 : -을 뻔했다 · radical en ㄹ : 울 뻔했다 · s'emploie au passé · souvent avec 하마터면",
+        "clozes": [
+          "길이 미끄러워서 {{넘어질 뻔했다}}.",
+          "하마터면 중요한 약속을 {{잊을 뻔했다}}.",
+          "늦잠을 자는 바람에 비행기를 {{놓칠 뻔했다}}."
+        ]
+      }
     }
   ]
 }
