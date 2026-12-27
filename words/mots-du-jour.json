@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-20",
-      "words": [
-        {
-          "ko": "비율",
-          "fr": "proportion, taux",
-          "example": "운동을 하는 사람의 비율이 높아졌다.",
-          "level": 4
-        },
-        {
-          "ko": "응답자",
-          "fr": "personne interrogée (sondage)",
-          "example": "응답자의 30%가 '그렇다'고 답했다.",
-          "level": 4
-        },
-        {
-          "ko": "원인",
-          "fr": "cause, origine",
-          "example": "사고의 원인을 조사하고 있다.",
-          "level": 3
-        },
-        {
-          "ko": "발전",
-          "fr": "développement, progrès",
-          "example": "기술이 빠르게 발전하고 있다.",
-          "level": 3
-        },
-        {
-          "ko": "정책",
-          "fr": "politique (publique), mesure",
-          "example": "정부는 새로운 정책을 발표했다.",
-          "level": 4
-        }
-      ],
-      "grammar": {
-        "form": "Style écrit -ㄴ/는다",
-        "meaning": "style écrit neutre (obligatoire aux questions 52 à 54)",
-        "rule": "V + 받침 : -는다 (먹는다) · V sans 받침 : -ㄴ다 (간다) · A : forme du dictionnaire (높다) · passé : -았/었다",
-        "clozes": [
-          "운동을 하는 직장인이 18%에서 31%로 {{증가하였다}}.",
-          "요즘 많은 사람들이 아침에 운동을 {{한다}}.",
-          "이러한 변화의 원인은 건강에 대한 관심이 {{높아졌기}} 때문이다."
-        ]
-      }
-    },
-    {
       "date": "2026-12-21",
       "words": [
         {
@@ -312,6 +267,51 @@
           "이 책은 {{재미있을 뿐만 아니라}} 배울 것도 많다.",
           "독서를 하면 지식이 {{늘 뿐만 아니라}} 집중력도 좋아진다.",
           "아이들{{뿐만 아니라}} 어른들도 이 만화를 좋아한다."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "words": [
+        {
+          "ko": "확산",
+          "fr": "propagation, diffusion",
+          "example": "스마트폰의 확산으로 종이 신문을 읽는 사람이 줄었다.",
+          "level": 5
+        },
+        {
+          "ko": "여론",
+          "fr": "opinion publique",
+          "example": "새 정책에 반대하는 여론이 높아지고 있다.",
+          "level": 5
+        },
+        {
+          "ko": "유출",
+          "fr": "fuite (de données, d'informations)",
+          "example": "개인 정보 유출을 막으려면 비밀번호를 자주 바꿔야 한다.",
+          "level": 5
+        },
+        {
+          "ko": "사생활",
+          "fr": "vie privée",
+          "example": "유명인의 사생활도 보호받아야 한다.",
+          "level": 4
+        },
+        {
+          "ko": "침해",
+          "fr": "atteinte, violation (d'un droit)",
+          "example": "허락 없이 남의 사진을 인터넷에 올리는 것은 사생활 침해이다.",
+          "level": 5
+        }
+      ],
+      "grammar": {
+        "form": "A/V-(으)ㄴ/는 반면에",
+        "meaning": "alors que, tandis que, en revanche (contraste)",
+        "rule": "V présent : -는 반면에 · V passé : -(으)ㄴ 반면에 · A : -(으)ㄴ 반면에 · 있다/없다 : -는 반면에 · N : -인 반면에 · les deux parties s'opposent · 에 peut tomber",
+        "clozes": [
+          "수출은 {{늘어난 반면에}} 소비는 줄어들었다.",
+          "이 제품은 가격이 {{싼 반면에}} 품질이 떨어진다.",
+          "형은 운동을 {{좋아하는 반면에}} 동생은 책 읽기를 좋아한다."
         ]
       }
     }
