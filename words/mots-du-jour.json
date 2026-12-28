@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-21",
-      "words": [
-        {
-          "ko": "오염",
-          "fr": "pollution",
-          "example": "공장 폐수 때문에 강물의 오염이 심해졌다.",
-          "level": 4
-        },
-        {
-          "ko": "배출",
-          "fr": "émission, rejet",
-          "example": "이산화탄소 배출을 줄이기 위한 정책이 필요하다.",
-          "level": 4
-        },
-        {
-          "ko": "기후",
-          "fr": "climat",
-          "example": "기후 변화로 여름이 점점 더워지고 있다.",
-          "level": 4
-        },
-        {
-          "ko": "일회용품",
-          "fr": "produits jetables",
-          "example": "매장 안에서는 일회용품 사용이 금지되었다.",
-          "level": 4
-        },
-        {
-          "ko": "친환경",
-          "fr": "écologique, respectueux de l'environnement",
-          "example": "정부는 친환경 자동차 구매를 지원하고 있다.",
-          "level": 4
-        }
-      ],
-      "grammar": {
-        "form": "V-는 바람에",
-        "meaning": "à cause de (un imprévu, résultat gênant)",
-        "rule": "Verbe seulement, toujours -는 바람에 même au passé · 2e partie au passé · pas d'ordre ni de proposition après",
-        "clozes": [
-          "늦잠을 {{자는 바람에}} 회의에 늦었다.",
-          "갑자기 비가 {{오는 바람에}} 소풍이 취소되었다.",
-          "차가 {{막히는 바람에}} 비행기를 놓쳤다."
-        ]
-      }
-    },
-    {
       "date": "2026-12-22",
       "words": [
         {
@@ -312,6 +267,51 @@
           "수출은 {{늘어난 반면에}} 소비는 줄어들었다.",
           "이 제품은 가격이 {{싼 반면에}} 품질이 떨어진다.",
           "형은 운동을 {{좋아하는 반면에}} 동생은 책 읽기를 좋아한다."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "words": [
+        {
+          "ko": "소통",
+          "fr": "communication, échange (entre personnes)",
+          "example": "가족 사이에도 소통이 부족하면 오해가 생기기 쉽다.",
+          "level": 4
+        },
+        {
+          "ko": "존중",
+          "fr": "respect (d'une personne, d'une opinion)",
+          "example": "나와 다른 의견도 존중하는 태도가 필요하다.",
+          "level": 4
+        },
+        {
+          "ko": "편견",
+          "fr": "préjugé",
+          "example": "외국인에 대한 편견을 없애기 위해 노력해야 한다.",
+          "level": 5
+        },
+        {
+          "ko": "양보",
+          "fr": "concession, fait de céder (sa place, son tour)",
+          "example": "서로 조금씩 양보한 덕분에 문제를 쉽게 해결할 수 있었다.",
+          "level": 4
+        },
+        {
+          "ko": "봉사",
+          "fr": "bénévolat, service rendu aux autres",
+          "example": "그는 주말마다 노인 복지 시설에서 봉사 활동을 한다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "N 덕분에 / V-(으)ㄴ 덕분에",
+        "meaning": "grâce à (résultat positif)",
+        "rule": "N : 덕분에 sans particule · V passé : -(으)ㄴ 덕분에 · V présent : -는 덕분에 · A : -(으)ㄴ 덕분에 · résultat positif (contraire : -는 바람에) · fin de phrase : 덕분이다",
+        "clozes": [
+          "한국 친구 {{덕분에}} 한국어 실력이 많이 늘었다.",
+          "매일 꾸준히 {{연습한 덕분에}} 대회에서 좋은 성적을 거두었다.",
+          "지하철역이 {{가까운 덕분에}} 출퇴근이 편하다."
         ]
       }
     }
