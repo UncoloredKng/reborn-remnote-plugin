@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-22",
-      "words": [
-        {
-          "ko": "고령화",
-          "fr": "vieillissement de la population",
-          "example": "고령화가 빠르게 진행되면서 일할 사람이 줄고 있다.",
-          "level": 5
-        },
-        {
-          "ko": "저출산",
-          "fr": "faible natalité",
-          "example": "저출산이 계속되면 인구가 줄어들 수밖에 없다.",
-          "level": 5
-        },
-        {
-          "ko": "복지",
-          "fr": "protection sociale, bien-être social",
-          "example": "정부는 노인 복지를 위한 예산을 늘렸다.",
-          "level": 4
-        },
-        {
-          "ko": "세대",
-          "fr": "génération",
-          "example": "세대 간의 생각 차이를 줄이려면 대화가 필요하다.",
-          "level": 4
-        },
-        {
-          "ko": "부양하다",
-          "fr": "subvenir aux besoins de (sa famille)",
-          "example": "그는 혼자 일하며 가족을 부양하고 있다.",
-          "level": 5
-        }
-      ],
-      "grammar": {
-        "form": "A/V-(으)ㄹ수록",
-        "meaning": "plus… plus…",
-        "rule": "Sans 받침 : -ㄹ수록 · avec 받침 : -을수록 · radical en ㄹ : 멀수록 · N : -일수록 · pour insister : -(으)면 -(으)ㄹ수록",
-        "clozes": [
-          "산에서는 높이 {{올라갈수록}} 기온이 낮아진다.",
-          "나이가 {{많을수록}} 건강에 신경을 써야 한다.",
-          "생각하면 {{생각할수록}} 화가 난다."
-        ]
-      }
-    },
-    {
       "date": "2026-12-23",
       "words": [
         {
@@ -312,6 +267,51 @@
           "한국 친구 {{덕분에}} 한국어 실력이 많이 늘었다.",
           "매일 꾸준히 {{연습한 덕분에}} 대회에서 좋은 성적을 거두었다.",
           "지하철역이 {{가까운 덕분에}} 출퇴근이 편하다."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "words": [
+        {
+          "ko": "체험",
+          "fr": "expérience vécue, activité qu'on essaie soi-même",
+          "example": "이 마을에서는 외국인 관광객도 김치 만들기 체험을 할 수 있다.",
+          "level": 4
+        },
+        {
+          "ko": "보존",
+          "fr": "conservation, préservation",
+          "example": "전통문화의 보존을 위해 정부와 시민이 함께 노력해야 한다.",
+          "level": 5
+        },
+        {
+          "ko": "홍보",
+          "fr": "promotion, communication (faire connaître)",
+          "example": "지역 축제의 홍보를 위해 짧은 영상을 만들었다.",
+          "level": 4
+        },
+        {
+          "ko": "명소",
+          "fr": "site connu, lieu réputé",
+          "example": "이 다리는 야경이 아름다워서 관광 명소가 되었다.",
+          "level": 4
+        },
+        {
+          "ko": "교류",
+          "fr": "échanges (entre pays, groupes, cultures)",
+          "example": "두 나라는 오래전부터 문화 교류를 이어 오고 있다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "A/V-(으)ㄴ/는 셈이다",
+        "meaning": "c'est comme si…, cela revient à… (tout compte fait)",
+        "rule": "V présent : -는 셈이다 · V passé : -(으)ㄴ 셈이다 · A : -(으)ㄴ 셈이다 · N : -인 셈이다 · souvent après -(으)니(까) · ne pas confondre avec -(으)ㄹ 셈이다 (avoir l'intention de)",
+        "clozes": [
+          "숙제가 한 문제만 남았으니 거의 다 {{끝난 셈이다}}.",
+          "하루에 커피를 두 잔씩 마시니 일주일에 열네 잔을 {{마시는 셈이다}}.",
+          "그는 이 동네에서 30년을 살았으니 이곳이 {{고향인 셈이다}}."
         ]
       }
     }
