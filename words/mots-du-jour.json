@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-23",
-      "words": [
-        {
-          "ko": "채용",
-          "fr": "recrutement, embauche",
-          "example": "기업들이 신입 사원 채용을 늘리고 있다.",
-          "level": 4
-        },
-        {
-          "ko": "임금",
-          "fr": "salaire, rémunération",
-          "example": "물가는 크게 올랐지만 임금은 그대로이다.",
-          "level": 4
-        },
-        {
-          "ko": "업무",
-          "fr": "tâche, travail (professionnel)",
-          "example": "그는 새로운 업무에 빨리 적응했다.",
-          "level": 4
-        },
-        {
-          "ko": "경력",
-          "fr": "expérience professionnelle, parcours",
-          "example": "이 일을 하려면 3년 이상의 경력이 필요하다.",
-          "level": 4
-        },
-        {
-          "ko": "실업",
-          "fr": "chômage",
-          "example": "경기가 나빠지면서 실업 문제가 심각해졌다.",
-          "level": 4
-        }
-      ],
-      "grammar": {
-        "form": "A/V-(으)ㄹ 리가 없다",
-        "meaning": "il est impossible que…",
-        "rule": "Sans 받침 : -ㄹ 리가 없다 · avec 받침 : -을 리가 없다 · radical en ㄹ : 알 리가 없다 · passé : -았/었을 리가 없다 · N : -일 리가 없다",
-        "clozes": [
-          "그렇게 정직한 사람이 거짓말을 {{할 리가 없다}}.",
-          "이 식당은 늘 손님이 많으니까 맛이 {{없을 리가 없다}}.",
-          "어제 하루 종일 같이 있었으니까 그가 그 일을 {{했을 리가 없다}}."
-        ]
-      }
-    },
-    {
       "date": "2026-12-24",
       "words": [
         {
@@ -312,6 +267,51 @@
           "숙제가 한 문제만 남았으니 거의 다 {{끝난 셈이다}}.",
           "하루에 커피를 두 잔씩 마시니 일주일에 열네 잔을 {{마시는 셈이다}}.",
           "그는 이 동네에서 30년을 살았으니 이곳이 {{고향인 셈이다}}."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "words": [
+        {
+          "ko": "화재",
+          "fr": "incendie (terme formel)",
+          "example": "겨울에는 공기가 건조해서 화재가 발생하기 쉽다.",
+          "level": 4
+        },
+        {
+          "ko": "대피",
+          "fr": "évacuation, mise à l'abri",
+          "example": "건물 안에 있던 사람들은 안내 방송을 듣고 안전한 곳으로 대피했다.",
+          "level": 5
+        },
+        {
+          "ko": "지진",
+          "fr": "tremblement de terre, séisme",
+          "example": "지진이 발생하면 먼저 책상 아래로 몸을 피해야 한다.",
+          "level": 4
+        },
+        {
+          "ko": "대비",
+          "fr": "préparation (face à un risque, à l'avenir)",
+          "example": "태풍에 대한 대비가 부족해서 피해가 컸다.",
+          "level": 4
+        },
+        {
+          "ko": "신고",
+          "fr": "signalement, déclaration (police, pompiers…)",
+          "example": "주민의 빠른 신고 덕분에 불이 크게 번지지 않았다.",
+          "level": 4
+        }
+      ],
+      "grammar": {
+        "form": "V/A-이/히/리/기/우-, V-게 하다",
+        "meaning": "faire faire, rendre (causatif)",
+        "rule": "-이- : 먹이다, 높이다, 줄이다 · -히- : 앉히다, 넓히다 · -리- : 알리다, 살리다, 늘리다 · -기- : 웃기다, 남기다 · -우- : 깨우다, 재우다, 태우다 · sans forme courte : V-게 하다 · repère : 을/를 → causatif (사고가 줄다 / 사고를 줄이다)",
+        "clozes": [
+          "엄마가 아기에게 우유를 {{먹였다}}. (먹다)",
+          "이 회사는 광고 비용을 크게 {{줄였다}}. (줄다)",
+          "선생님은 학생들을 운동장으로 {{대피하게 했다}}. (대피하다)"
         ]
       }
     }
