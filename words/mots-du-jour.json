@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-25",
-      "words": [
-        {
-          "ko": "소비",
-          "fr": "consommation",
-          "example": "경기가 나빠지면서 소비가 크게 줄었다.",
-          "level": 4
-        },
-        {
-          "ko": "생산",
-          "fr": "production",
-          "example": "새 공장이 문을 열면서 자동차 생산이 크게 늘었다.",
-          "level": 4
-        },
-        {
-          "ko": "지출",
-          "fr": "dépenses",
-          "example": "외식을 자주 하는 바람에 이번 달 지출이 늘었다.",
-          "level": 4
-        },
-        {
-          "ko": "저축",
-          "fr": "épargne",
-          "example": "미래를 위해 저축을 시작하는 젊은이가 늘고 있다.",
-          "level": 4
-        },
-        {
-          "ko": "수출",
-          "fr": "exportation",
-          "example": "한국의 화장품 수출이 해마다 증가하고 있다.",
-          "level": 4
-        }
-      ],
-      "grammar": {
-        "form": "A-다고 하다 / V-ㄴ/는다고 하다",
-        "meaning": "dire que… (rapporter une information)",
-        "rule": "V + 받침 : -는다고 · V sans 받침 : -ㄴ다고 · A et 있다/없다 : -다고 · N : -(이)라고 · passé : -았/었다고 · futur : -(으)ㄹ 것이라고",
-        "clozes": [
-          "뉴스에서 내일 눈이 많이 {{온다고 했다}}.",
-          "친구는 요즘 일이 너무 {{바쁘다고 했다}}.",
-          "그 사람은 자기가 {{기자라고 했다}}."
-        ]
-      }
-    },
-    {
       "date": "2026-12-26",
       "words": [
         {
@@ -289,6 +244,29 @@
           "ko": "해소",
           "fr": "fait d'évacuer, de faire disparaître (stress, problème)",
           "example": "가벼운 운동은 스트레스 해소에 도움이 된다.",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "words": [
+        {
+          "ko": "세금",
+          "fr": "impôt, taxe",
+          "example": "정부는 내년부터 담배에 붙는 세금을 올리기로 했다.",
+          "level": 3
+        },
+        {
+          "ko": "예산",
+          "fr": "budget (somme prévue)",
+          "example": "예산이 부족해서 행사 규모를 줄이기로 했다.",
+          "level": 4
+        },
+        {
+          "ko": "불황",
+          "fr": "récession, mauvaise conjoncture",
+          "example": "불황이 길어지면서 문을 닫는 가게가 늘고 있다.",
           "level": 5
         }
       ]
