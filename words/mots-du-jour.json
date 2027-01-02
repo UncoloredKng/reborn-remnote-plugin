@@ -1,51 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-12-26",
-      "words": [
-        {
-          "ko": "학습",
-          "fr": "apprentissage, étude",
-          "example": "인공지능을 활용한 학습 방법이 인기를 끌고 있다.",
-          "level": 4
-        },
-        {
-          "ko": "지식",
-          "fr": "connaissances, savoir",
-          "example": "책을 많이 읽으면 다양한 지식을 얻을 수 있다.",
-          "level": 3
-        },
-        {
-          "ko": "적성",
-          "fr": "aptitude, ce pour quoi on est fait",
-          "example": "직업을 고를 때는 적성을 먼저 생각해야 한다.",
-          "level": 4
-        },
-        {
-          "ko": "사교육",
-          "fr": "enseignement privé, cours particuliers (hors école)",
-          "example": "사교육에 쓰는 비용이 해마다 늘고 있다.",
-          "level": 5
-        },
-        {
-          "ko": "격차",
-          "fr": "écart, fossé (entre groupes)",
-          "example": "도시와 농촌의 교육 격차를 줄이기 위한 정책이 필요하다.",
-          "level": 5
-        }
-      ],
-      "grammar": {
-        "form": "A/V-(으)ㄹ 뿐만 아니라",
-        "meaning": "non seulement… mais aussi",
-        "rule": "Sans 받침 : -ㄹ 뿐만 아니라 · avec 받침 : -을 뿐만 아니라 · radical en ㄹ : 늘 뿐만 아니라 · passé : -았/었을 뿐만 아니라 · N : 뿐만 아니라 collé au nom · 2e partie souvent avec 도",
-        "clozes": [
-          "이 책은 {{재미있을 뿐만 아니라}} 배울 것도 많다.",
-          "독서를 하면 지식이 {{늘 뿐만 아니라}} 집중력도 좋아진다.",
-          "아이들{{뿐만 아니라}} 어른들도 이 만화를 좋아한다."
-        ]
-      }
-    },
-    {
       "date": "2026-12-27",
       "words": [
         {
@@ -267,6 +222,29 @@
           "ko": "불황",
           "fr": "récession, mauvaise conjoncture",
           "example": "불황이 길어지면서 문을 닫는 가게가 늘고 있다.",
+          "level": 5
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "words": [
+        {
+          "ko": "미세먼지",
+          "fr": "particules fines (pollution de l'air)",
+          "example": "미세먼지가 심한 날에는 마스크를 쓰는 것이 좋다.",
+          "level": 4
+        },
+        {
+          "ko": "생태계",
+          "fr": "écosystème",
+          "example": "기후 변화는 바다 생태계에 큰 영향을 미친다.",
+          "level": 5
+        },
+        {
+          "ko": "훼손",
+          "fr": "dégradation, détérioration (nature, patrimoine)",
+          "example": "관광객이 늘면서 자연 훼손이 심해지고 있다.",
           "level": 5
         }
       ]
